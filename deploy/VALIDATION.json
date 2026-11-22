@@ -1,0 +1,46 @@
+{
+  "WINDOWS": {
+    "task": "rev_e_carbon_copy",
+    "platform": "windows-x86_64",
+    "binary_sha256": "7677121936ddf1cf933336e94582e0e02144c63bdad35be00a8d05ac5e49a447",
+    "asset_sha256": "88e3addd8c7c5181aad57c1b139b4e54bd446a520113f55a527881f1702b30bf",
+    "public_files": {
+      "carbon": "eac19d4f222c88ad682b614f0b4b64cedae1a5a4165722f9a125ec2aa5abe1a1",
+      "carbon.exe": "7677121936ddf1cf933336e94582e0e02144c63bdad35be00a8d05ac5e49a447",
+      "last.spool": "88e3addd8c7c5181aad57c1b139b4e54bd446a520113f55a527881f1702b30bf",
+      "README.md": "339fed40555959d3c3111c33808bedede177e3c9ae42d151b071a1b5ba738596"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "39 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "alternate easy instances cover 16- and 96-byte flags and different wheel seeds"
+    ]
+  },
+  "LINUX": {
+    "task": "rev_e_carbon_copy",
+    "platform": "linux-x86_64",
+    "binary_sha256": "eac19d4f222c88ad682b614f0b4b64cedae1a5a4165722f9a125ec2aa5abe1a1",
+    "asset_sha256": "88e3addd8c7c5181aad57c1b139b4e54bd446a520113f55a527881f1702b30bf",
+    "public_files": {
+      "README.md": "339fed40555959d3c3111c33808bedede177e3c9ae42d151b071a1b5ba738596",
+      "carbon": "eac19d4f222c88ad682b614f0b4b64cedae1a5a4165722f9a125ec2aa5abe1a1",
+      "carbon.exe": "7677121936ddf1cf933336e94582e0e02144c63bdad35be00a8d05ac5e49a447",
+      "last.spool": "88e3addd8c7c5181aad57c1b139b4e54bd446a520113f55a527881f1702b30bf"
+    },
+    "passed": true,
+    "checks": [
+      "solver runs isolated from private files and recovers the exact flag",
+      "correct flag accepted through argv and stdin; help works",
+      "39 invalid inputs rejected, including the old flag and every one-character body mutation",
+      "missing, truncated and corrupted public assets handled without a crash",
+      "public handout has no private code, solution, or plaintext ASCII/UTF16 flag",
+      "2 alternate generated instances solved and accepted; generation deterministic",
+      "alternate easy instances cover 16- and 96-byte flags and different wheel seeds"
+    ]
+  }
+}

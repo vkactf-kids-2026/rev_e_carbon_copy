@@ -1,0 +1,22 @@
+{
+  "id": "rev_e_carbon_copy",
+  "name": "Копирка",
+  "category": "rev",
+  "difficulty": "easy",
+  "suggested_static_score": 100,
+  "flag": "vka{c4rb0n_c0p135_h4v3_4_m3m0ry_7d2b}",
+  "flag_comparison": "exact, case sensitive",
+  "description_file": "../give/README.md",
+  "public_files": [
+    "README.md",
+    "carbon",
+    "carbon.exe",
+    "last.spool"
+  ],
+  "hints_in_order": [
+    "Сравнивают не исходный ввод: найдите цикл, который читает символы по индексам.",
+    "Порядок индексов — перестановка. После XOR и вращения нужен обратный поиск в колесе замен. Колесо и carry обновляются после каждого восстановленного символа."
+  ],
+  "deployment": "offline attachment; no remote checker or daemon",
+  "note": "Organizer reference metadata, NOT a drop-in import format for a specific platform."
+}
